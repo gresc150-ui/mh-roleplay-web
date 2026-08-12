@@ -1,0 +1,300 @@
+@import url('https://fonts.googleapis.com/css2?family=Teko:wght@500;700&family=Rajdhani:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b0d0f;
+    color: #e0e0e0;
+    font-family: 'Rajdhani', sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+/* Navigáció */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background: rgba(15, 18, 22, 0.95);
+    border-bottom: 2px solid #556b2f;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(5px);
+}
+
+.logo {
+    font-family: 'Teko', sans-serif;
+    font-size: 32px;
+    letter-spacing: 2px;
+    color: #fff;
+}
+
+.logo-badge {
+    background: #556b2f;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 2px;
+    margin-right: 5px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: #b0b0b0;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #76a035;
+}
+
+/* Hero / Fő banner helyi háttérképpel */
+.hero {
+    position: relative;
+    height: 85vh;
+    background: url('hatter.webp') no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5%;
+    text-align: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(11, 13, 15, 0.7) 0%, rgba(11, 13, 15, 0.95) 100%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+}
+
+.status-tag {
+    display: inline-block;
+    background: rgba(118, 160, 53, 0.2);
+    border: 1px solid #76a035;
+    color: #76a035;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-family: 'Teko', sans-serif;
+    font-size: 64px;
+    line-height: 0.9;
+    letter-spacing: 3px;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.hero h1 .highlight {
+    color: #76a035;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #aaa;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Gombok */
+.btn-primary, .btn-secondary, .btn-dc {
+    padding: 12px 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+    clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.btn-primary {
+    background: #76a035;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #5f8229;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: #1a1e24;
+    color: #fff;
+    border: 1px solid #333;
+}
+
+.btn-secondary:hover {
+    background: #252b34;
+    border-color: #76a035;
+}
+
+.btn-dc {
+    background: #5865F2;
+    color: #fff;
+    clip-path: none;
+    border-radius: 3px;
+}
+
+/* Szekciók & Kártyák */
+.container {
+    padding: 80px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-family: 'Teko', sans-serif;
+    font-size: 42px;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 50px;
+    color: #fff;
+}
+
+.section-title span {
+    color: #76a035;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #121519;
+    border: 1px solid #1f242d;
+    border-left: 4px solid #76a035;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #333d4d;
+    border-left-color: #93c742;
+    transform: translateY(-3px);
+}
+
+.card-icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 22px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #8a93a0;
+    font-size: 15px;
+}
+
+/* Lábléc */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #07080a;
+    border-top: 1px solid #15181e;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Kompakt rendfokozati lista stílus */
+.category-title {
+    font-family: 'Teko', sans-serif;
+    font-size: 28px;
+    color: #76a035;
+    margin: 35px 0 15px 0;
+    text-align: left;
+    border-bottom: 1px solid #1f242d;
+    padding-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.rank-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.rank-card {
+    background: #121519;
+    border: 1px solid #1f242d;
+    border-left: 3px solid #76a035;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+    transition: 0.2s ease-in-out;
+}
+
+.rank-card:hover {
+    border-color: #76a035;
+    background: #181c22;
+    transform: translateX(3px);
+}
+
+.rank-img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    flex-shrink: 0;
+    filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.6));
+}
+
+.rank-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.rank-info h4 {
+    color: #fff;
+    font-size: 17px;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.rank-info p {
+    color: #888;
+    font-size: 12px;
+    margin-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
